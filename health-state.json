@@ -131,14 +131,14 @@
       "last_status": "可用"
     },
     "api.xunhuisi.store": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "api.yaohud.cn": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "api.ygking.cn": {
       "consecutive_failures": 2,
@@ -151,14 +151,14 @@
       "last_status": "可用"
     },
     "api.yutangxiaowu.cn": {
+      "consecutive_failures": 2,
+      "last_error": "timeout",
+      "last_status": "失效"
+    },
+    "c.wwwweb.top": {
       "consecutive_failures": 1,
       "last_error": "timeout",
       "last_status": "异常"
-    },
-    "c.wwwweb.top": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
     },
     "cp.chksz.top": {
       "consecutive_failures": 0,
@@ -171,9 +171,9 @@
       "last_status": "可用"
     },
     "ffapi.cn": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     },
     "gc.kxwa.top": {
       "consecutive_failures": 0,
@@ -181,9 +181,9 @@
       "last_status": "可用"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 2,
-      "last_error": "timeout",
-      "last_status": "失效"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "异常"
     },
     "m-api.ceseet.me": {
       "consecutive_failures": 0,
@@ -191,14 +191,14 @@
       "last_status": "可用"
     },
     "mcp.nianxinxz.com": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "timeout",
       "last_status": "异常"
     },
     "metings.qjqq.cn": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "music-api.gdstudio.xyz": {
       "consecutive_failures": 0,
@@ -231,8 +231,8 @@
       "last_status": "异常"
     },
     "musicserver.haitangw.cc": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "timeout",
       "last_status": "异常"
     },
     "ncm.kangqiovo.com": {
@@ -251,8 +251,8 @@
       "last_status": "失效"
     },
     "qt.haitangw.net": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "timeout",
       "last_status": "异常"
     },
     "source.shiqianjiang.cn": {
@@ -267,33 +267,33 @@
     },
     "wyapi.toubiec.cn": {
       "consecutive_failures": 2,
-      "last_error": "dns_nxdomain",
+      "last_error": "timeout",
       "last_status": "失效"
     },
     "yinyue.haitangw.net": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
+    },
+    "yy.kxwa.top": {
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "yy.zddyr.top": {
       "consecutive_failures": 2,
-      "last_error": "dns_nxdomain",
-      "last_status": "失效"
-    },
-    "yy1.zddyr.top": {
-      "consecutive_failures": 2,
-      "last_error": "dns_nxdomain",
+      "last_error": "timeout",
       "last_status": "失效"
     },
     "zddyr.top": {
       "consecutive_failures": 2,
-      "last_error": "dns_nxdomain",
+      "last_error": "timeout",
       "last_status": "失效"
     },
     "zrcdy.dpdns.org": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     }
   },
   "sources": {
@@ -304,7 +304,7 @@
     "grass": "异常",
     "helloworld": "可用",
     "huanyin": "可用",
-    "huibq": "失效",
+    "huibq": "异常",
     "hyw": "失效",
     "jiexiang": "可用",
     "juhe": "异常",
@@ -314,5 +314,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-11 16:17"
+  "updated_at": "2026-12-12 16:13"
 }
